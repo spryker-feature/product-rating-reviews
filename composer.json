@@ -8,14 +8,14 @@
     "require": {
         "php": ">=8.2",
         "spryker-shop/product-review-widget": "^1.21.0",
-        "spryker/product-review": "^2.16.0",
+        "spryker/product-review": "^2.17.0",
         "spryker/product-review-gui": "^1.9.0",
         "spryker/product-review-search": "^1.15.0",
         "spryker/product-review-storage": "^1.9.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     }
 }
